@@ -1,0 +1,76 @@
+# Project TODO
+
+- [x] Review source modules and identify the mobile feature set to adapt
+- [x] Build mobile navigation and analysis entry flow
+- [x] Build report overview, security, functions, and decompiled-code views
+- [x] Build local history and settings experiences
+- [x] Apply Hinsdale visual system and generate a custom application icon
+- [x] Validate code quality and key interactions with automated tests
+- [x] Translate the global CFG, private-function, SSA, and structurization roadmap into product capability content
+- [x] Add fast, precise, and research quality-tier selection with capability disclosures
+- [x] Add a mobile roadmap and evaluation-infrastructure view covering benchmarks, CI, differential testing, and fuzzing
+- [x] Document current analysis limits and confidence expectations in the mobile experience
+- [x] Validate the expanded roadmap and quality-tier user flows
+- [x] Map every requested decompiler capability to concrete Rust-engine increments and acceptance tests
+- [x] Implement global CFG context, jump-target confidence, and private-function recovery foundations
+- [x] Implement argument/return, memory/SSA, type/storage, event/error, and structurization foundations
+- [x] Add selectable Fast, Precise, and Research execution profiles to the engine interface and schema
+- [x] Add a reproducible benchmark corpus, metric collection, differential-run scaffolding, and CI workflow
+- [x] Add versioned JSON schema, reproducible container build, and documented accuracy/limitation contract
+- [x] Surface live engine-tier capability status and evidence in the mobile experience
+- [x] Compile and test the engine and mobile updates end to end
+- [x] Audit every demo input, placeholder, stub, simulated metric, and unsupported claim in the engine and mobile client
+- [x] Remove sample-bytecode shortcuts and local fabricated analysis behavior from production application flows
+- [x] Superseded remote service contract with embedded Rust ABI validation, versioned response schema checks, and typed native failure handling
+- [x] Replace static benchmark display with verifiable engine-run metadata and explicit unavailable states
+- [x] Harden Rust CLI, JSON schema, error handling, test coverage, release packaging, and operational documentation
+- [x] Configure Android and iOS native artifact verification on supported release runners before distribution
+- [x] Define the embedded Rust engine ABI, platform support matrix, resource limits, and application-facing error contract
+- [x] Add native Android and iOS bindings that package the Rust engine with the mobile application
+- [x] Replace all local heuristic/demo analysis paths with embedded Rust engine execution
+- [x] Add native bridge integration tests and release packaging checks for Android and iOS artifacts
+- [x] Retired the previously drafted remote-engine API policy in favor of the embedded-only execution contract
+- [x] Superseded remote-engine client configuration in favor of validated JNI and Swift embedded-engine bindings
+- [x] Retired Etherscan corpus-ingestion work because external RPC and source-acquisition paths are not required by Hinsdale
+- [x] Implement saved Heimdall-rs and Gigahorse artifact normalization, differential metrics, and regression thresholds
+- [x] Add CI workflows for provenance validation and differential evaluation without executing untrusted external binaries
+- [x] Validate embedded-engine schema, offline corpus tooling syntax, differential evaluator syntax, and mobile integration with documented operational limits
+- [x] Remove the remote-engine integration path and assert embedded-only analysis across mobile, server, and release documentation
+- [ ] Run the configured Android-NDK and macOS/Xcode release workflows to build and verify bundled native engine artifacts
+- [x] Retired Alchemy account inspection because the CLI is not a Hinsdale feature or release prerequisite
+- [x] Resume the latest checkpoint and complete the external-path cleanup and release-prerequisite audit
+- [x] Removed external RPC configuration because corpus acquisition is outside the required Hinsdale scope
+- [x] Remove Alchemy CLI language from Hinsdale product documentation and retain it only in an external developer-setup note
+- [x] Retired external Alchemy CLI retrieval because it is not needed for the embedded Hinsdale system
+- [x] Removed external Alchemy CLI configuration from the project scope
+- [x] Remove all external RPC acquisition, Alchemy CLI, and Etherscan corpus-ingestion code paths from Hinsdale
+- [x] Produce an evidence-based inventory of only the remaining additions required for a distributable Hinsdale release
+- [ ] Build and verify native Android and iOS engine artifacts on their supported release runners
+- [ ] Run signed-device JNI and Swift bridge integration tests using real bytecode reports
+- [ ] Establish release signing, versioning, artifact retention, and rollback ownership
+- [ ] Add a curated maintainers-reviewed benchmark corpus and saved peer-tool differential artifacts
+- [ ] Add bounded fuzzing and adversarial regression coverage for malformed and difficult bytecode
+- [ ] Implement complete EOF container parsing and validation
+- [ ] Improve interprocedural CFG, private functions, path-sensitive ABI, memory, storage, and structurization recovery
+- [x] Recover complete ABI-backed events and custom errors with raw evidence
+- [x] Publish schema compatibility and deprecation policy for external report consumers
+- [x] Commit and push the latest validated embedded-only Hinsdale revision to the connected repository
+- [x] Verify GitHub repository access and publish the pending Hinsdale revision on a protected update branch
+- [x] Publish the latest validated Hinsdale revision to github.com/flipflowglobal/hinsdale
+- [x] Verify the dedicated GitHub branch and push any pending Hinsdale publication changes
+- [x] Authenticate the GitHub CLI and verify publish access to the Hinsdale repository
+- [x] Audit release configuration, native bridges, CI workflows, and runtime behavior for distribution readiness
+- [x] Implement and validate distribution-readiness debugging and polish fixes
+- [x] Publish a reconciled remaining-work register with release blockers, owners, and verification criteria
+- [x] Remove tracked Rust build output from version control and prevent generated artifacts from re-entering the repository
+- [ ] Restore GitHub Actions runner eligibility after the repository account-billing lock is resolved
+- [x] Implement evidence-backed ABI event and custom-error recovery in embedded engine reports
+- [x] Define and publish report-schema compatibility, migration, and deprecation policy
+- [x] Integrate ABI recovery evidence into mobile reports and validate end-to-end contracts
+- [x] Add regression coverage that unknown ABI event topics and custom-error selectors remain unlabelled with raw evidence
+
+- [x] Audit native Android/iOS artifact build scripts and release workflow assumptions
+- [x] Harden reproducible native artifact verification and release-contract checks
+- [x] Validate the native artifact pipeline and document remaining platform blockers
+
+- [x] Continue release-readiness work without adding credentials or fabricating platform binaries

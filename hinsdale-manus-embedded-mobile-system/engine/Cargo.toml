@@ -28,7 +28,7 @@ rustc-hash  = "1"            # fast non-crypto hashing
 sha2        = "0.10"         # SHA-256 provenance for bytecode and report artifacts
 
 # Python FFI
-pyo3        = { version = "0.21", features = ["extension-module"], optional = true }
+pyo3        = { version = "0.29", features = ["extension-module"], optional = true }
 
 [features]
 default     = []
